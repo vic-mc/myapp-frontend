@@ -1,5 +1,5 @@
 // API 配置
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:3001";
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:3001/api";
 
 // API 响应接口
 export interface ApiResponse<T = unknown> {
